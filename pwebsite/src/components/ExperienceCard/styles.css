@@ -1,0 +1,41 @@
+.experience-card {
+    background-color: var(--panel-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+    margin: 16px 0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.experience-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.experience-card h3 {
+    font-size: 1.5rem;
+    color: var(--text);
+    margin: 0 0 8px;
+}
+
+.experience-card h4 {
+    font-size: 1.2rem;
+    color: var(--muted);
+    margin: 0 0 4px;
+}
+
+.experience-card time {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.experience-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 8px 0 0;
+}
+
+.experience-card li {
+    color: var(--text);
+    margin: 4px 0;
+}
