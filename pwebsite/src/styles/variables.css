@@ -1,0 +1,11 @@
+
+:root {
+  --bg: #0b0f14;
+  --panel-bg: rgba(10, 12, 15, 0.9);
+  --text: #e6eef6;
+  --muted: #9aa6b2;
+  --accent: #64d2ff;
+  --terminal-green: #7fff9e;
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --shadow: 0 10px 25px rgba(2, 6, 23, 0.6);
+}

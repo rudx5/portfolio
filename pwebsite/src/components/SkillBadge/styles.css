@@ -1,0 +1,21 @@
+.skill-badge {
+    display: inline-block;
+    padding: 0.5em 1em;
+    margin: 0.5em;
+    border-radius: 12px;
+    background-color: var(--panel-bg);
+    color: var(--text);
+    font-family: 'Source Code Pro', monospace;
+    font-size: 0.9rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-badge:hover {
+    transform: scale(1.05);
+    box-shadow: var(--shadow);
+}
+
+.skill-badge:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--accent);
+}

@@ -1,0 +1,67 @@
+/* styles.css */
+:root {
+  --bg: #0b0f14;
+  --panel-bg: rgba(10, 12, 15, 0.9);
+  --text: #e6eef6;
+  --muted: #9aa6b2;
+  --accent: #64d2ff;
+  --terminal-green: #7fff9e;
+  --shadow: 0 10px 25px rgba(2, 6, 23, 0.6);
+}
+
+.terminal-nav {
+  display: flex;
+  align-items: center;
+  background-color: var(--panel-bg);
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.window-controls {
+  display: flex;
+  margin-right: auto;
+}
+
+.window-control {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 4px;
+}
+
+.control-red {
+  background-color: #ff5c5c;
+}
+
+.control-orange {
+  background-color: #ffbd44;
+}
+
+.control-green {
+  background-color: #5cff5c;
+}
+
+.terminal-title {
+  font-family: 'Source Code Pro', monospace;
+  color: var(--terminal-green);
+  margin: 0 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-link {
+  color: var(--text);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--accent);
+}

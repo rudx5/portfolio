@@ -1,0 +1,53 @@
+.project-card {
+    background-color: var(--panel-bg);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 220ms cubic-bezier(.2,.8,.2,1), box-shadow 220ms;
+    cursor: pointer;
+}
+
+.project-card:hover,
+.project-card:focus {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pc-body {
+    padding: 16px;
+}
+
+.pc-body h3 {
+    font-size: 1.5rem;
+    margin: 0 0 8px;
+}
+
+.pc-short {
+    color: var(--muted);
+    margin: 0 0 16px;
+}
+
+.pc-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tech-list {
+    display: flex;
+    gap: 8px;
+}
+
+.tech-pill {
+    background-color: var(--terminal-green);
+    color: var(--text);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+}

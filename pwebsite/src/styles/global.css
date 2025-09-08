@@ -1,0 +1,62 @@
+
+/* Global styles for the application */
+
+:root {
+    --bg: #0b0f14;
+    --panel-bg: rgba(10, 12, 15, 0.9);
+    --text: #e6eef6;
+    --muted: #9aa6b2;
+    --accent: #64d2ff;
+    --terminal-green: #7fff9e;
+    --shadow: 0 10px 25px rgba(2, 6, 23, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.terminal-line {
+    display: block;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 1rem;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    0% { border-color: transparent; }
+    50% { border-color: var(--terminal-green); }
+    100% { border-color: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .terminal-line .typed { animation: none; border-right: none; }
+}
